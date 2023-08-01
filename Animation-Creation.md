@@ -2,7 +2,7 @@ For animations, I recommend using Aseprite. it is very easy to use.
 
 1. First you need to draw the animation itself in aseprite. The image must be square! 
 
-![image](https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExcmJqYXJvMWFpZzV3ZW44MWc0OXJneGhvbHZvMThmNHJhcHEzZnBpYSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/tji6mezpbKoZrO5GXA/giphy.gif)
+![gif](https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExcmJqYXJvMWFpZzV3ZW44MWc0OXJneGhvbHZvMThmNHJhcHEzZnBpYSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/tji6mezpbKoZrO5GXA/giphy.gif)
 
 2. then you need to dot with a certain color in the corners on each frame.
 
